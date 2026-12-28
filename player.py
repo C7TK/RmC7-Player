@@ -55,7 +55,7 @@ class RmC7Player(ctk.CTk):
     )
     self.next_btn.grid(row=0, column=2, padx=8)
 
-    # Volume Slider
+    # this is the volume slider
     vol_frame = ctk.CTkFrame(self, fg_color="transparent")
     vol_frame.pack(pady=5)
     ctk.CTkLabel(vol_frame, text="🔊").pack(side="left", padx=5)

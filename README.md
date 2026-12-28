@@ -1,3 +1,4 @@
 ## music player
-thing
-\nmade with python
+thing  
+
+made with python

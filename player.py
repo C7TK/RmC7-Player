@@ -32,11 +32,11 @@ class RmC7Player(ctk.CTk):
     )
     self.track_label.pack(pady=(20, 10))
 
-    # playlist scrollable frame
+    # Playlist Scrollable Frame
     self.playlist_frame = ctk.CTkScrollableFrame(self, width=360, height=260)
     self.playlist_frame.pack(pady=10, padx=20)
 
-    # controls frame
+    # Controls Frame
     controls_frame = ctk.CTkFrame(self, fg_color="transparent")
     controls_frame.pack(pady=15)
 
@@ -55,7 +55,7 @@ class RmC7Player(ctk.CTk):
     )
     self.next_btn.grid(row=0, column=2, padx=8)
 
-    # this is the volume slider
+    # Volume Slider
     vol_frame = ctk.CTkFrame(self, fg_color="transparent")
     vol_frame.pack(pady=5)
     ctk.CTkLabel(vol_frame, text="🔊").pack(side="left", padx=5)
@@ -66,7 +66,7 @@ class RmC7Player(ctk.CTk):
     pygame.mixer.music.set_volume(0.7)
     self.vol_slider.pack(side="left")
 
-    # load folder button
+    # Load Folder Button
     self.load_btn = ctk.CTkButton(
         self,
         text="Load Music Folder",
@@ -86,7 +86,7 @@ class RmC7Player(ctk.CTk):
       widget.destroy()
     self.playlist.clear()
 
-    # supported file types and other stuff
+    # audio files and stuff
     supported = (".mp3", ".wav", ".ogg", ".flac")
     for file in sorted(os.listdir(folder)):
       if file.lower().endswith(supported):
